@@ -78,6 +78,59 @@
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
 
+    <tr onmouseleave="reagent_stop()" onmouseenter="reagent_start()" bgcolor="#ffffd0">
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <div class="one">
+          <div class="two" id='reagent_image'><video id='reagent_video' width=100% height=100% muted loop playsinline preload="auto">
+          <source src="images/ReAgent_video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+          </video></div>
+          <img src='images/ReAgent.png' width=100%>
+        </div>
+        <script type="text/javascript">
+          // The loop plays from the start while the mouse is over the row, and is still otherwise.
+          function reagent_start() {
+            var video = document.getElementById('reagent_video');
+            video.currentTime = 0;
+            video.play();
+            document.getElementById('reagent_image').style.opacity = "1";
+          }
+
+          function reagent_stop() {
+            document.getElementById('reagent_video').pause();
+            document.getElementById('reagent_image').style.opacity = "0";
+          }
+          reagent_stop()
+        </script>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <a href="https://andrewguo.com/pub/reagent">
+          <span class="papertitle">Self-Improving Agentic Data Generation
+</span>
+        </a>
+        <br>
+          <strong>Andrew Y. Guo</strong><sup>*</sup>,
+          <a href="https://anaghmalik.com/">Anagh Malik</a><sup>*</sup>,
+          <a href="https://howardxiao.ca/">Howard Xiao</a><sup>*</sup>,
+          <a href="https://albertguo.com/">Albert Y. Guo</a>,
+          <a href="https://web.stanford.edu/~gordonwz/">Gordon Wetzstein</a>,
+          <a href="https://www.cs.toronto.edu/~kyros/">Kiriakos N. Kutulakos</a>,
+          <a href="https://davidlindell.com/">David B. Lindell</a>
+          &nbsp;<small>(<sup>*</sup>equal contribution)</small>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://andrewguo.com/pub/reagent">project page</a> /
+        <a href="https://arxiv.org/abs/2612.09394">arXiv</a> /
+        <a href="https://github.com/andrewyguo/ReAgent">code</a>
+        <p></p>
+        <p>
+          A self-improving agent that diagnoses a student vision model&rsquo;s failures and guides an image generator to address them; the student matches models trained on 40&times; as many labeled real images.
+        </p>
+      </td>
+    </tr>
+
+
     <tr onmouseout="dark3r_stop()" onmouseover="dark3r_start()" bgcolor="#ffffd0">
       <td style="padding:16px;width:20%;vertical-align:middle">
         <div class="one">
